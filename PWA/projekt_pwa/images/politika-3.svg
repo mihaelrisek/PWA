@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#d81c1c"/>
+  <circle cx="260" cy="350" r="120" fill="#f4d538"/>
+  <circle cx="940" cy="350" r="120" fill="#f4d538"/>
+  <polygon points="260,250 283,320 357,320 298,362 321,432 260,388 199,432 222,362 163,320 237,320" fill="#d81c1c"/>
+  <polygon points="940,250 963,320 1037,320 978,362 1001,432 940,388 879,432 902,362 843,320 917,320" fill="#d81c1c"/>
+  <circle cx="600" cy="220" r="80" fill="#c4a089"/>
+  <rect x="500" y="300" width="200" height="260" fill="#5b6b5a"/>
+  <rect x="520" y="190" width="160" height="40" fill="#2b201c"/>
+  <text x="600" y="640" font-size="58" text-anchor="middle" fill="#fff3d8" font-family="Georgia, serif">Politik</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#d7e5f3"/>
+  <rect x="80" y="90" width="440" height="520" rx="20" fill="#5f7084"/>
+  <rect x="560" y="120" width="280" height="420" rx="20" fill="#7794b4"/>
+  <rect x="860" y="120" width="250" height="420" rx="20" fill="#99b5d1"/>
+  <circle cx="300" cy="250" r="90" fill="#e6c5a6"/>
+  <rect x="220" y="340" width="160" height="180" fill="#2f3d50"/>
+  <circle cx="700" cy="250" r="78" fill="#e2bf9f"/>
+  <rect x="625" y="328" width="150" height="155" fill="#486789"/>
+  <text x="600" y="640" font-size="64" text-anchor="middle" fill="#23313f" font-family="Georgia, serif">Politik</text>
+</svg>
